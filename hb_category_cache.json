@@ -102857,6 +102857,30 @@
       "merge": false
     },
     {
+      "categoryId": 80383017,
+      "name": "Bebek Diş Fırçası",
+      "displayName": "Bebek Diş Fırçası",
+      "parentCategoryId": 26012110,
+      "paths": [
+        "Kozmetik Kişisel Bakım",
+        "Sağlık / Kişisel Bakım",
+        "Ağız Bakım Ürünleri",
+        "Bebek Diş Fırçası"
+      ],
+      "leaf": true,
+      "status": "ACTIVE",
+      "type": "HB",
+      "sortId": "3",
+      "available": true,
+      "productTypes": [
+        {
+          "name": "Bebek Diş Fırçası & Macunu",
+          "productTypeId": 80857055
+        }
+      ],
+      "merge": false
+    },
+    {
       "categoryId": 80383019,
       "name": "Bebek Tırnak Bakım",
       "displayName": "Bebek Tırnak Bakım",
@@ -102875,6 +102899,30 @@
         {
           "name": "Bebek Sağlığı",
           "productTypeId": 3510
+        }
+      ],
+      "merge": false
+    },
+    {
+      "categoryId": 80383018,
+      "name": "Bebek Diş Macunu",
+      "displayName": "Bebek Diş Macunu",
+      "parentCategoryId": 26012110,
+      "paths": [
+        "Kozmetik Kişisel Bakım",
+        "Sağlık / Kişisel Bakım",
+        "Ağız Bakım Ürünleri",
+        "Bebek Diş Macunu"
+      ],
+      "leaf": true,
+      "status": "ACTIVE",
+      "type": "HB",
+      "sortId": "5",
+      "available": true,
+      "productTypes": [
+        {
+          "name": "Bebek Diş Fırçası & Macunu",
+          "productTypeId": 80857055
         }
       ],
       "merge": false
@@ -116521,6 +116569,30 @@
         {
           "name": "Vazo",
           "productTypeId": 80731001
+        }
+      ],
+      "merge": false
+    },
+    {
+      "categoryId": 80857655,
+      "name": "Charm",
+      "displayName": "Charm",
+      "parentCategoryId": 80586080,
+      "paths": [
+        "Altın / Takı / Mücevher",
+        "Takı & Mücevher",
+        "Kadın",
+        "Charm"
+      ],
+      "leaf": true,
+      "status": "ACTIVE",
+      "type": "HB",
+      "sortId": null,
+      "available": true,
+      "productTypes": [
+        {
+          "name": "Aksesuarlar",
+          "productTypeId": 2117
         }
       ],
       "merge": false
