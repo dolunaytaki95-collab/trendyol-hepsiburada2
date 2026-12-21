@@ -102874,8 +102874,8 @@
       "available": true,
       "productTypes": [
         {
-          "name": "Bebek Diş Fırçası & Macunu",
-          "productTypeId": 80857055
+          "name": "Ağız ve Diş Bakımı",
+          "productTypeId": 3593
         }
       ],
       "merge": false
@@ -102921,8 +102921,8 @@
       "available": true,
       "productTypes": [
         {
-          "name": "Bebek Diş Fırçası & Macunu",
-          "productTypeId": 80857055
+          "name": "Ağız ve Diş Bakımı",
+          "productTypeId": 3593
         }
       ],
       "merge": false
