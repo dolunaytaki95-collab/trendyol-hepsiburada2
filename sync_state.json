@@ -3,7 +3,7 @@
     "86990000000000022": {
       "barcode": "86990000000000022",
       "lastPrice": null,
-      "lastSeen": "2026-12-24T21:14:32.027544",
+      "lastSeen": "2026-12-25T01:27:57.342055",
       "missingRuns": 0,
       "newProductStatus": "CATEGORY_REVIEW_REQUIRED",
       "productCode": "",
@@ -13,12 +13,12 @@
     "8699000000000011": {
       "barcode": "8699000000000011",
       "lastPrice": null,
-      "lastSeen": "2026-12-24T21:14:32.027575",
+      "lastSeen": "2026-12-25T01:27:57.342082",
       "missingFields": [
         "merchantSku, barcode veya price"
       ],
       "missingRuns": 0,
-      "newProductStatus": "CATEGORY_ATTRIBUTES_UNAVAILABLE",
+      "newProductStatus": "MANDATORY_FIELDS_REQUIRED",
       "productCode": "",
       "stockCode": "",
       "title": "XUPING Gold Renk Sonsuzluk Desenli Zirkon Taşlı Çelik Bileklik"
@@ -26,7 +26,7 @@
     "8699000000000022": {
       "barcode": "8699000000000022",
       "lastPrice": null,
-      "lastSeen": "2026-12-24T21:14:32.027916",
+      "lastSeen": "2026-12-25T01:27:57.342370",
       "missingRuns": 0,
       "newProductStatus": "CATEGORY_REVIEW_REQUIRED",
       "productCode": "",
@@ -36,12 +36,12 @@
     "8699000000000024": {
       "barcode": "8699000000000024",
       "lastPrice": null,
-      "lastSeen": "2026-12-24T21:14:32.027891",
+      "lastSeen": "2026-12-25T01:27:57.342347",
       "missingFields": [
         "merchantSku, barcode veya price"
       ],
       "missingRuns": 0,
-      "newProductStatus": "CATEGORY_ATTRIBUTES_UNAVAILABLE",
+      "newProductStatus": "MANDATORY_FIELDS_REQUIRED",
       "productCode": "",
       "stockCode": "",
       "title": "Çoklu İtalyan Modeli Gold kolye"
@@ -49,7 +49,7 @@
     "8699000000000025": {
       "barcode": "8699000000000025",
       "lastPrice": null,
-      "lastSeen": "2026-12-24T21:14:32.027879",
+      "lastSeen": "2026-12-25T01:27:57.342337",
       "missingRuns": 0,
       "newProductStatus": "CATEGORY_REVIEW_REQUIRED",
       "productCode": "",
@@ -59,7 +59,7 @@
     "8699000000000057": {
       "barcode": "8699000000000057",
       "lastPrice": null,
-      "lastSeen": "2026-12-24T21:14:32.027058",
+      "lastSeen": "2026-12-25T01:27:57.341599",
       "missingRuns": 0,
       "newProductStatus": "CATEGORY_REVIEW_REQUIRED",
       "productCode": "",
@@ -69,12 +69,12 @@
     "8699000000000100": {
       "barcode": "8699000000000100",
       "lastPrice": null,
-      "lastSeen": "2026-12-24T21:14:32.027864",
+      "lastSeen": "2026-12-25T01:27:57.342323",
       "missingFields": [
         "merchantSku, barcode veya price"
       ],
       "missingRuns": 0,
-      "newProductStatus": "CATEGORY_ATTRIBUTES_UNAVAILABLE",
+      "newProductStatus": "MANDATORY_FIELDS_REQUIRED",
       "productCode": "",
       "stockCode": "",
       "title": "Damla Taşlı Gold Kolye"
@@ -82,12 +82,12 @@
     "86990000000001001": {
       "barcode": "86990000000001001",
       "lastPrice": null,
-      "lastSeen": "2026-12-24T21:14:32.027003",
+      "lastSeen": "2026-12-25T01:27:57.341523",
       "missingFields": [
         "merchantSku, barcode veya price"
       ],
       "missingRuns": 0,
-      "newProductStatus": "CATEGORY_ATTRIBUTES_UNAVAILABLE",
+      "newProductStatus": "MANDATORY_FIELDS_REQUIRED",
       "productCode": "",
       "stockCode": "",
       "title": "Dolunay Takı Ayarlanabilir Çiçek Tasarımlı Zirkon Yüzük"
@@ -95,12 +95,12 @@
     "86990000000001002": {
       "barcode": "86990000000001002",
       "lastPrice": null,
-      "lastSeen": "2026-12-24T21:14:32.027348",
+      "lastSeen": "2026-12-25T01:27:57.341877",
       "missingFields": [
         "merchantSku, barcode veya price"
       ],
       "missingRuns": 0,
-      "newProductStatus": "CATEGORY_ATTRIBUTES_UNAVAILABLE",
+      "newProductStatus": "MANDATORY_FIELDS_REQUIRED",
       "productCode": "",
       "stockCode": "",
       "title": "Dolunay Takı Modern Desenli Çelik Erkek Bileklik"
@@ -108,12 +108,12 @@
     "86990000000001003": {
       "barcode": "86990000000001003",
       "lastPrice": null,
-      "lastSeen": "2026-12-24T21:14:32.027335",
+      "lastSeen": "2026-12-25T01:27:57.341865",
       "missingFields": [
         "merchantSku, barcode veya price"
       ],
       "missingRuns": 0,
-      "newProductStatus": "CATEGORY_ATTRIBUTES_UNAVAILABLE",
+      "newProductStatus": "MANDATORY_FIELDS_REQUIRED",
       "productCode": "",
       "stockCode": "",
       "title": "Dolunay Takı Ayarlanabilir Premium Kadın Çelik Yüzük"
@@ -121,7 +121,7 @@
     "86990000000001004": {
       "barcode": "86990000000001004",
       "lastPrice": null,
-      "lastSeen": "2026-12-24T21:14:32.027322",
+      "lastSeen": "2026-12-25T01:27:57.341852",
       "missingRuns": 0,
       "newProductStatus": "CATEGORY_REVIEW_REQUIRED",
       "productCode": "",
@@ -131,12 +131,12 @@
     "86990000000001005": {
       "barcode": "86990000000001005",
       "lastPrice": null,
-      "lastSeen": "2026-12-24T21:14:32.027309",
+      "lastSeen": "2026-12-25T01:27:57.341840",
       "missingFields": [
         "merchantSku, barcode veya price"
       ],
       "missingRuns": 0,
-      "newProductStatus": "CATEGORY_ATTRIBUTES_UNAVAILABLE",
+      "newProductStatus": "MANDATORY_FIELDS_REQUIRED",
       "productCode": "",
       "stockCode": "",
       "title": "Dolunay Takı Zarif Kırmızı Damla Taşlı Zümrüt Kolye ( Çelik)"
@@ -144,12 +144,12 @@
     "86990000000001007": {
       "barcode": "86990000000001007",
       "lastPrice": null,
-      "lastSeen": "2026-12-24T21:14:32.027293",
+      "lastSeen": "2026-12-25T01:27:57.341825",
       "missingFields": [
         "merchantSku, barcode veya price"
       ],
       "missingRuns": 0,
-      "newProductStatus": "CATEGORY_ATTRIBUTES_UNAVAILABLE",
+      "newProductStatus": "MANDATORY_FIELDS_REQUIRED",
       "productCode": "",
       "stockCode": "",
       "title": "Dolunay Takı İnci Detaylı Deniz Yıldızı Çelik Kolye Gold"
@@ -157,12 +157,12 @@
     "86990000000001008": {
       "barcode": "86990000000001008",
       "lastPrice": null,
-      "lastSeen": "2026-12-24T21:14:32.027277",
+      "lastSeen": "2026-12-25T01:27:57.341811",
       "missingFields": [
         "merchantSku, barcode veya price"
       ],
       "missingRuns": 0,
-      "newProductStatus": "CATEGORY_ATTRIBUTES_UNAVAILABLE",
+      "newProductStatus": "MANDATORY_FIELDS_REQUIRED",
       "productCode": "",
       "stockCode": "",
       "title": "Dolunay Takı Burgulu Zincir Kolye Çelik"
@@ -170,12 +170,12 @@
     "86990000000001010": {
       "barcode": "86990000000001010",
       "lastPrice": null,
-      "lastSeen": "2026-12-24T21:14:32.027017",
+      "lastSeen": "2026-12-25T01:27:57.341542",
       "missingFields": [
         "merchantSku, barcode veya price"
       ],
       "missingRuns": 0,
-      "newProductStatus": "CATEGORY_ATTRIBUTES_UNAVAILABLE",
+      "newProductStatus": "MANDATORY_FIELDS_REQUIRED",
       "productCode": "",
       "stockCode": "",
       "title": "Dolunay Takı Vintage Kadın Çelik Kelepçe Bilezik"
@@ -183,12 +183,12 @@
     "8699000000000101031": {
       "barcode": "8699000000000101031",
       "lastPrice": null,
-      "lastSeen": "2026-12-24T21:14:32.026962",
+      "lastSeen": "2026-12-25T01:27:57.341466",
       "missingFields": [
         "merchantSku, barcode veya price"
       ],
       "missingRuns": 0,
-      "newProductStatus": "CATEGORY_ATTRIBUTES_UNAVAILABLE",
+      "newProductStatus": "MANDATORY_FIELDS_REQUIRED",
       "productCode": "",
       "stockCode": "",
       "title": "Yeşil Zümrüt Küpe Çelik"
@@ -196,12 +196,12 @@
     "86990000000001010312": {
       "barcode": "86990000000001010312",
       "lastPrice": null,
-      "lastSeen": "2026-12-24T21:14:32.026926",
+      "lastSeen": "2026-12-25T01:27:57.341402",
       "missingFields": [
         "merchantSku, barcode veya price"
       ],
       "missingRuns": 0,
-      "newProductStatus": "CATEGORY_ATTRIBUTES_UNAVAILABLE",
+      "newProductStatus": "MANDATORY_FIELDS_REQUIRED",
       "productCode": "",
       "stockCode": "",
       "title": "Dolunay Takı Şık Çelik 2 Renk Erkek Kolye"
@@ -209,12 +209,12 @@
     "8699000000000101055": {
       "barcode": "8699000000000101055",
       "lastPrice": null,
-      "lastSeen": "2026-12-24T21:14:32.026855",
+      "lastSeen": "2026-12-25T01:27:57.341306",
       "missingFields": [
         "merchantSku, barcode veya price"
       ],
       "missingRuns": 0,
-      "newProductStatus": "CATEGORY_ATTRIBUTES_UNAVAILABLE",
+      "newProductStatus": "MANDATORY_FIELDS_REQUIRED",
       "productCode": "",
       "stockCode": "",
       "title": "Dolunay Takı Vintage Kelepçe Bilezik"
@@ -222,12 +222,12 @@
     "86990000000001010551": {
       "barcode": "86990000000001010551",
       "lastPrice": null,
-      "lastSeen": "2026-12-24T21:14:32.026913",
+      "lastSeen": "2026-12-25T01:27:57.341384",
       "missingFields": [
         "merchantSku, barcode veya price"
       ],
       "missingRuns": 0,
-      "newProductStatus": "CATEGORY_ATTRIBUTES_UNAVAILABLE",
+      "newProductStatus": "MANDATORY_FIELDS_REQUIRED",
       "productCode": "",
       "stockCode": "",
       "title": "Yarım Halka Taşlı Gold Çelik Küpe"
@@ -235,12 +235,12 @@
     "86990000000001010558699000000000101068": {
       "barcode": "86990000000001010558699000000000101068",
       "lastPrice": null,
-      "lastSeen": "2026-12-24T21:14:32.026869",
+      "lastSeen": "2026-12-25T01:27:57.341325",
       "missingFields": [
         "merchantSku, barcode veya price"
       ],
       "missingRuns": 0,
-      "newProductStatus": "CATEGORY_ATTRIBUTES_UNAVAILABLE",
+      "newProductStatus": "MANDATORY_FIELDS_REQUIRED",
       "productCode": "",
       "stockCode": "",
       "title": "Çift renk detayli erkek kolye"
@@ -248,12 +248,12 @@
     "8699000000000101056": {
       "barcode": "8699000000000101056",
       "lastPrice": null,
-      "lastSeen": "2026-12-24T21:14:32.026835",
+      "lastSeen": "2026-12-25T01:27:57.341282",
       "missingFields": [
         "merchantSku, barcode veya price"
       ],
       "missingRuns": 0,
-      "newProductStatus": "CATEGORY_ATTRIBUTES_UNAVAILABLE",
+      "newProductStatus": "MANDATORY_FIELDS_REQUIRED",
       "productCode": "",
       "stockCode": "",
       "title": "Dolunay Takı Vintage Kelepçe Bilezik"
@@ -261,7 +261,7 @@
     "8699000000000101057": {
       "barcode": "8699000000000101057",
       "lastPrice": null,
-      "lastSeen": "2026-12-24T21:14:32.026939",
+      "lastSeen": "2026-12-25T01:27:57.341434",
       "missingRuns": 0,
       "newProductStatus": "CATEGORY_REVIEW_REQUIRED",
       "productCode": "",
@@ -271,12 +271,12 @@
     "8699000000000101088": {
       "barcode": "8699000000000101088",
       "lastPrice": null,
-      "lastSeen": "2026-12-24T21:14:32.026952",
+      "lastSeen": "2026-12-25T01:27:57.341452",
       "missingFields": [
         "merchantSku, barcode veya price"
       ],
       "missingRuns": 0,
-      "newProductStatus": "CATEGORY_ATTRIBUTES_UNAVAILABLE",
+      "newProductStatus": "MANDATORY_FIELDS_REQUIRED",
       "productCode": "",
       "stockCode": "",
       "title": "Sakura Sallantılı Beyaz Çiçekli Çelik Kolye"
@@ -284,7 +284,7 @@
     "86990000000001010882": {
       "barcode": "86990000000001010882",
       "lastPrice": null,
-      "lastSeen": "2026-12-24T21:14:32.026901",
+      "lastSeen": "2026-12-25T01:27:57.341367",
       "missingRuns": 0,
       "newProductStatus": "CATEGORY_REVIEW_REQUIRED",
       "productCode": "",
@@ -294,12 +294,12 @@
     "86990000000001011": {
       "barcode": "86990000000001011",
       "lastPrice": null,
-      "lastSeen": "2026-12-24T21:14:32.027264",
+      "lastSeen": "2026-12-25T01:27:57.341800",
       "missingFields": [
         "merchantSku, barcode veya price"
       ],
       "missingRuns": 0,
-      "newProductStatus": "CATEGORY_ATTRIBUTES_UNAVAILABLE",
+      "newProductStatus": "MANDATORY_FIELDS_REQUIRED",
       "productCode": "",
       "stockCode": "",
       "title": "Dolunay Takı Kristal Çiçek Bileklik Dönen Kristal"
@@ -307,7 +307,7 @@
     "86990000000001012": {
       "barcode": "86990000000001012",
       "lastPrice": null,
-      "lastSeen": "2026-12-24T21:14:32.027251",
+      "lastSeen": "2026-12-25T01:27:57.341788",
       "missingRuns": 0,
       "newProductStatus": "CATEGORY_REVIEW_REQUIRED",
       "productCode": "",
@@ -317,7 +317,7 @@
     "86990000000001013": {
       "barcode": "86990000000001013",
       "lastPrice": null,
-      "lastSeen": "2026-12-24T21:14:32.027240",
+      "lastSeen": "2026-12-25T01:27:57.341778",
       "missingRuns": 0,
       "newProductStatus": "CATEGORY_REVIEW_REQUIRED",
       "productCode": "",
@@ -327,12 +327,12 @@
     "86990000000001014": {
       "barcode": "86990000000001014",
       "lastPrice": null,
-      "lastSeen": "2026-12-24T21:14:32.027226",
+      "lastSeen": "2026-12-25T01:27:57.341765",
       "missingFields": [
         "merchantSku, barcode veya price"
       ],
       "missingRuns": 0,
-      "newProductStatus": "CATEGORY_ATTRIBUTES_UNAVAILABLE",
+      "newProductStatus": "MANDATORY_FIELDS_REQUIRED",
       "productCode": "",
       "stockCode": "",
       "title": "Dolunay Takı Zarif Çiçek Detaylı Sallantılı Kolye"
@@ -340,12 +340,12 @@
     "86990000000001015": {
       "barcode": "86990000000001015",
       "lastPrice": null,
-      "lastSeen": "2026-12-24T21:14:32.027096",
+      "lastSeen": "2026-12-25T01:27:57.341644",
       "missingFields": [
         "merchantSku, barcode veya price"
       ],
       "missingRuns": 0,
-      "newProductStatus": "CATEGORY_ATTRIBUTES_UNAVAILABLE",
+      "newProductStatus": "MANDATORY_FIELDS_REQUIRED",
       "productCode": "",
       "stockCode": "",
       "title": "Dolunay Takı Yonca Desenli Silver Çelik Kelepçe Bilezik"
@@ -353,12 +353,12 @@
     "86990000000001017": {
       "barcode": "86990000000001017",
       "lastPrice": null,
-      "lastSeen": "2026-12-24T21:14:32.027212",
+      "lastSeen": "2026-12-25T01:27:57.341753",
       "missingFields": [
         "merchantSku, barcode veya price"
       ],
       "missingRuns": 0,
-      "newProductStatus": "CATEGORY_ATTRIBUTES_UNAVAILABLE",
+      "newProductStatus": "MANDATORY_FIELDS_REQUIRED",
       "productCode": "",
       "stockCode": "",
       "title": "Dolunay Takı Zarif Kuğu Kolye"
@@ -366,12 +366,12 @@
     "86990000000001018": {
       "barcode": "86990000000001018",
       "lastPrice": null,
-      "lastSeen": "2026-12-24T21:14:32.027202",
+      "lastSeen": "2026-12-25T01:27:57.341743",
       "missingFields": [
         "merchantSku, barcode veya price"
       ],
       "missingRuns": 0,
-      "newProductStatus": "CATEGORY_ATTRIBUTES_UNAVAILABLE",
+      "newProductStatus": "MANDATORY_FIELDS_REQUIRED",
       "productCode": "",
       "stockCode": "",
       "title": "Dolunay Takı Siyah Gümüş Zincir Kolye"
@@ -379,7 +379,7 @@
     "86990000000001019": {
       "barcode": "86990000000001019",
       "lastPrice": null,
-      "lastSeen": "2026-12-24T21:14:32.027190",
+      "lastSeen": "2026-12-25T01:27:57.341732",
       "missingRuns": 0,
       "newProductStatus": "CATEGORY_REVIEW_REQUIRED",
       "productCode": "",
@@ -389,12 +389,12 @@
     "86990000000001020": {
       "barcode": "86990000000001020",
       "lastPrice": null,
-      "lastSeen": "2026-12-24T21:14:32.027178",
+      "lastSeen": "2026-12-25T01:27:57.341720",
       "missingFields": [
         "merchantSku, barcode veya price"
       ],
       "missingRuns": 0,
-      "newProductStatus": "CATEGORY_ATTRIBUTES_UNAVAILABLE",
+      "newProductStatus": "MANDATORY_FIELDS_REQUIRED",
       "productCode": "",
       "stockCode": "",
       "title": "Dolunay Takı 316L Çelik Erkek Bileklik"
@@ -402,12 +402,12 @@
     "86990000000001021": {
       "barcode": "86990000000001021",
       "lastPrice": null,
-      "lastSeen": "2026-12-24T21:14:32.027081",
+      "lastSeen": "2026-12-25T01:27:57.341631",
       "missingFields": [
         "merchantSku, barcode veya price"
       ],
       "missingRuns": 0,
-      "newProductStatus": "CATEGORY_ATTRIBUTES_UNAVAILABLE",
+      "newProductStatus": "MANDATORY_FIELDS_REQUIRED",
       "productCode": "",
       "stockCode": "",
       "title": "Dolunay Takı Vintage Kelepçe Bilezik"
@@ -415,12 +415,12 @@
     "86990000000001022": {
       "barcode": "86990000000001022",
       "lastPrice": null,
-      "lastSeen": "2026-12-24T21:14:32.027166",
+      "lastSeen": "2026-12-25T01:27:57.341709",
       "missingFields": [
         "merchantSku, barcode veya price"
       ],
       "missingRuns": 0,
-      "newProductStatus": "CATEGORY_ATTRIBUTES_UNAVAILABLE",
+      "newProductStatus": "MANDATORY_FIELDS_REQUIRED",
       "productCode": "",
       "stockCode": "",
       "title": "Dolunay Takı Deniz Yıldızı Yüzük"
@@ -428,12 +428,12 @@
     "86990000000001023": {
       "barcode": "86990000000001023",
       "lastPrice": null,
-      "lastSeen": "2026-12-24T21:14:32.027069",
+      "lastSeen": "2026-12-25T01:27:57.341615",
       "missingFields": [
         "merchantSku, barcode veya price"
       ],
       "missingRuns": 0,
-      "newProductStatus": "CATEGORY_ATTRIBUTES_UNAVAILABLE",
+      "newProductStatus": "MANDATORY_FIELDS_REQUIRED",
       "productCode": "",
       "stockCode": "",
       "title": "Dolunay Takı Şans Yoncası Kelepçe"
@@ -441,7 +441,7 @@
     "86990000000001025": {
       "barcode": "86990000000001025",
       "lastPrice": null,
-      "lastSeen": "2026-12-24T21:14:32.027155",
+      "lastSeen": "2026-12-25T01:27:57.341699",
       "missingRuns": 0,
       "newProductStatus": "CATEGORY_REVIEW_REQUIRED",
       "productCode": "",
@@ -451,7 +451,7 @@
     "86990000000001036": {
       "barcode": "86990000000001036",
       "lastPrice": null,
-      "lastSeen": "2026-12-24T21:14:32.026975",
+      "lastSeen": "2026-12-25T01:27:57.341483",
       "missingRuns": 0,
       "newProductStatus": "CATEGORY_REVIEW_REQUIRED",
       "productCode": "",
@@ -461,12 +461,12 @@
     "86990000000001097": {
       "barcode": "86990000000001097",
       "lastPrice": null,
-      "lastSeen": "2026-12-24T21:14:32.027360",
+      "lastSeen": "2026-12-25T01:27:57.341888",
       "missingFields": [
         "merchantSku, barcode veya price"
       ],
       "missingRuns": 0,
-      "newProductStatus": "CATEGORY_ATTRIBUTES_UNAVAILABLE",
+      "newProductStatus": "MANDATORY_FIELDS_REQUIRED",
       "productCode": "",
       "stockCode": "",
       "title": "Dolunay Takı Şık Pembe Kelebek Kolye"
@@ -474,12 +474,12 @@
     "869900000000012": {
       "barcode": "869900000000012",
       "lastPrice": null,
-      "lastSeen": "2026-12-24T21:14:32.028009",
+      "lastSeen": "2026-12-25T01:27:57.342478",
       "missingFields": [
         "merchantSku, barcode veya price"
       ],
       "missingRuns": 0,
-      "newProductStatus": "CATEGORY_ATTRIBUTES_UNAVAILABLE",
+      "newProductStatus": "MANDATORY_FIELDS_REQUIRED",
       "productCode": "",
       "stockCode": "",
       "title": "7 Element taşlı ve parlak çelik Kolye Gold"
@@ -487,12 +487,12 @@
     "869900000000018": {
       "barcode": "869900000000018",
       "lastPrice": null,
-      "lastSeen": "2026-12-24T21:14:32.027967",
+      "lastSeen": "2026-12-25T01:27:57.342429",
       "missingFields": [
         "merchantSku, barcode veya price"
       ],
       "missingRuns": 0,
-      "newProductStatus": "CATEGORY_ATTRIBUTES_UNAVAILABLE",
+      "newProductStatus": "MANDATORY_FIELDS_REQUIRED",
       "productCode": "",
       "stockCode": "",
       "title": "AY YILDIZ DESENLİ TAŞ DETAYLI ÇELİK KOLYE GOLD"
@@ -500,7 +500,7 @@
     "869900000000023": {
       "barcode": "869900000000023",
       "lastPrice": null,
-      "lastSeen": "2026-12-24T21:14:32.027029",
+      "lastSeen": "2026-12-25T01:27:57.341560",
       "missingRuns": 0,
       "newProductStatus": "CATEGORY_REVIEW_REQUIRED",
       "productCode": "",
@@ -510,7 +510,7 @@
     "869900000000024": {
       "barcode": "869900000000024",
       "lastPrice": null,
-      "lastSeen": "2026-12-24T21:14:32.027903",
+      "lastSeen": "2026-12-25T01:27:57.342358",
       "missingRuns": 0,
       "newProductStatus": "CATEGORY_REVIEW_REQUIRED",
       "productCode": "",
@@ -520,7 +520,7 @@
     "869900000000027": {
       "barcode": "869900000000027",
       "lastPrice": null,
-      "lastSeen": "2026-12-24T21:14:32.027843",
+      "lastSeen": "2026-12-25T01:27:57.342304",
       "missingRuns": 0,
       "newProductStatus": "CATEGORY_REVIEW_REQUIRED",
       "productCode": "",
@@ -530,12 +530,12 @@
     "869900000000031": {
       "barcode": "869900000000031",
       "lastPrice": null,
-      "lastSeen": "2026-12-24T21:14:32.027827",
+      "lastSeen": "2026-12-25T01:27:57.342292",
       "missingFields": [
         "merchantSku, barcode veya price"
       ],
       "missingRuns": 0,
-      "newProductStatus": "CATEGORY_ATTRIBUTES_UNAVAILABLE",
+      "newProductStatus": "MANDATORY_FIELDS_REQUIRED",
       "productCode": "",
       "stockCode": "",
       "title": "Şık Ve Ağır Metal Uçlu Erkek Paslanmaz Çelik Kolye"
@@ -543,7 +543,7 @@
     "869900000000032": {
       "barcode": "869900000000032",
       "lastPrice": null,
-      "lastSeen": "2026-12-24T21:14:32.027041",
+      "lastSeen": "2026-12-25T01:27:57.341577",
       "missingRuns": 0,
       "newProductStatus": "CATEGORY_REVIEW_REQUIRED",
       "productCode": "",
@@ -553,12 +553,12 @@
     "869900000000033": {
       "barcode": "869900000000033",
       "lastPrice": null,
-      "lastSeen": "2026-12-24T21:14:32.027799",
+      "lastSeen": "2026-12-25T01:27:57.342279",
       "missingFields": [
         "merchantSku, barcode veya price"
       ],
       "missingRuns": 0,
-      "newProductStatus": "CATEGORY_ATTRIBUTES_UNAVAILABLE",
+      "newProductStatus": "MANDATORY_FIELDS_REQUIRED",
       "productCode": "",
       "stockCode": "",
       "title": "Parlak Taş Desenli Kelebek Model Gold Çelik Kolye"
@@ -566,7 +566,7 @@
     "869900000000035": {
       "barcode": "869900000000035",
       "lastPrice": null,
-      "lastSeen": "2026-12-24T21:14:32.027771",
+      "lastSeen": "2026-12-25T01:27:57.342254",
       "missingRuns": 0,
       "newProductStatus": "CATEGORY_REVIEW_REQUIRED",
       "productCode": "",
@@ -576,7 +576,7 @@
     "869900000000036": {
       "barcode": "869900000000036",
       "lastPrice": null,
-      "lastSeen": "2026-12-24T21:14:32.027786",
+      "lastSeen": "2026-12-25T01:27:57.342268",
       "missingRuns": 0,
       "newProductStatus": "CATEGORY_REVIEW_REQUIRED",
       "productCode": "",
@@ -586,12 +586,12 @@
     "869900000000040": {
       "barcode": "869900000000040",
       "lastPrice": null,
-      "lastSeen": "2026-12-24T21:14:32.027757",
+      "lastSeen": "2026-12-25T01:27:57.342242",
       "missingFields": [
         "merchantSku, barcode veya price"
       ],
       "missingRuns": 0,
-      "newProductStatus": "CATEGORY_ATTRIBUTES_UNAVAILABLE",
+      "newProductStatus": "MANDATORY_FIELDS_REQUIRED",
       "productCode": "",
       "stockCode": "",
       "title": "Dolunay Takı Gold Renk Çelik Bordo Taşlı Zirkon Detaylı Kalkan Kolye"
@@ -599,7 +599,7 @@
     "869900000000041": {
       "barcode": "869900000000041",
       "lastPrice": null,
-      "lastSeen": "2026-12-24T21:14:32.027740",
+      "lastSeen": "2026-12-25T01:27:57.342227",
       "missingRuns": 0,
       "newProductStatus": "CATEGORY_REVIEW_REQUIRED",
       "productCode": "",
@@ -609,7 +609,7 @@
     "869900000000042": {
       "barcode": "869900000000042",
       "lastPrice": null,
-      "lastSeen": "2026-12-24T21:14:32.027728",
+      "lastSeen": "2026-12-25T01:27:57.342217",
       "missingRuns": 0,
       "newProductStatus": "CATEGORY_REVIEW_REQUIRED",
       "productCode": "",
@@ -619,12 +619,12 @@
     "869900000000044": {
       "barcode": "869900000000044",
       "lastPrice": null,
-      "lastSeen": "2026-12-24T21:14:32.027714",
+      "lastSeen": "2026-12-25T01:27:57.342205",
       "missingFields": [
         "merchantSku, barcode veya price"
       ],
       "missingRuns": 0,
-      "newProductStatus": "CATEGORY_ATTRIBUTES_UNAVAILABLE",
+      "newProductStatus": "MANDATORY_FIELDS_REQUIRED",
       "productCode": "",
       "stockCode": "",
       "title": "Dolunay Takı 316L Çelik Gold Burgu Zincir Erkek Bileklik"
@@ -632,12 +632,12 @@
     "869900000000045": {
       "barcode": "869900000000045",
       "lastPrice": null,
-      "lastSeen": "2026-12-24T21:14:32.027699",
+      "lastSeen": "2026-12-25T01:27:57.342192",
       "missingFields": [
         "merchantSku, barcode veya price"
       ],
       "missingRuns": 0,
-      "newProductStatus": "CATEGORY_ATTRIBUTES_UNAVAILABLE",
+      "newProductStatus": "MANDATORY_FIELDS_REQUIRED",
       "productCode": "",
       "stockCode": "",
       "title": "Dolunay Takı Parlak Taş Detaylı Baget Çelik Yüzük Gold"
@@ -645,12 +645,12 @@
     "869900000000048": {
       "barcode": "869900000000048",
       "lastPrice": null,
-      "lastSeen": "2026-12-24T21:14:32.027685",
+      "lastSeen": "2026-12-25T01:27:57.342179",
       "missingFields": [
         "merchantSku, barcode veya price"
       ],
       "missingRuns": 0,
-      "newProductStatus": "CATEGORY_ATTRIBUTES_UNAVAILABLE",
+      "newProductStatus": "MANDATORY_FIELDS_REQUIRED",
       "productCode": "",
       "stockCode": "",
       "title": "Dolunay Takı Renkli Taşlı Yaprak Deseneli Sallantılı Gold Çelik Küpe"
@@ -658,7 +658,7 @@
     "869900000000052": {
       "barcode": "869900000000052",
       "lastPrice": null,
-      "lastSeen": "2026-12-24T21:14:32.027668",
+      "lastSeen": "2026-12-25T01:27:57.342164",
       "missingRuns": 0,
       "newProductStatus": "CATEGORY_REVIEW_REQUIRED",
       "productCode": "",
@@ -668,7 +668,7 @@
     "869900000000053": {
       "barcode": "869900000000053",
       "lastPrice": null,
-      "lastSeen": "2026-12-24T21:14:32.027653",
+      "lastSeen": "2026-12-25T01:27:57.342150",
       "missingRuns": 0,
       "newProductStatus": "CATEGORY_REVIEW_REQUIRED",
       "productCode": "",
@@ -678,12 +678,12 @@
     "869900000000054": {
       "barcode": "869900000000054",
       "lastPrice": null,
-      "lastSeen": "2026-12-24T21:14:32.027633",
+      "lastSeen": "2026-12-25T01:27:57.342135",
       "missingFields": [
         "merchantSku, barcode veya price"
       ],
       "missingRuns": 0,
-      "newProductStatus": "CATEGORY_ATTRIBUTES_UNAVAILABLE",
+      "newProductStatus": "MANDATORY_FIELDS_REQUIRED",
       "productCode": "",
       "stockCode": "",
       "title": "Dolunay Takı Gold Renk Modern Tasarım Zirkon Detaylı Kadın Yüzük"
@@ -691,12 +691,12 @@
     "869900000000055": {
       "barcode": "869900000000055",
       "lastPrice": null,
-      "lastSeen": "2026-12-24T21:14:32.027617",
+      "lastSeen": "2026-12-25T01:27:57.342121",
       "missingFields": [
         "merchantSku, barcode veya price"
       ],
       "missingRuns": 0,
-      "newProductStatus": "CATEGORY_ATTRIBUTES_UNAVAILABLE",
+      "newProductStatus": "MANDATORY_FIELDS_REQUIRED",
       "productCode": "",
       "stockCode": "",
       "title": "Dolunay Takı Modern Tasarım Siyah Çelik Erkek Kolye"
@@ -704,12 +704,12 @@
     "8699000000000555": {
       "barcode": "8699000000000555",
       "lastPrice": null,
-      "lastSeen": "2026-12-24T21:14:32.027126",
+      "lastSeen": "2026-12-25T01:27:57.341672",
       "missingFields": [
         "merchantSku, barcode veya price"
       ],
       "missingRuns": 0,
-      "newProductStatus": "CATEGORY_ATTRIBUTES_UNAVAILABLE",
+      "newProductStatus": "MANDATORY_FIELDS_REQUIRED",
       "productCode": "",
       "stockCode": "",
       "title": "Dolunay Takı Infinity Gold Renk Taş İşlemeli Kadın Kelepçe Bilezik"
@@ -717,7 +717,7 @@
     "869900000000058": {
       "barcode": "869900000000058",
       "lastPrice": null,
-      "lastSeen": "2026-12-24T21:14:32.027590",
+      "lastSeen": "2026-12-25T01:27:57.342096",
       "missingRuns": 0,
       "newProductStatus": "CATEGORY_REVIEW_REQUIRED",
       "productCode": "",
@@ -727,12 +727,12 @@
     "869900000000067": {
       "barcode": "869900000000067",
       "lastPrice": null,
-      "lastSeen": "2026-12-24T21:14:32.027604",
+      "lastSeen": "2026-12-25T01:27:57.342108",
       "missingFields": [
         "merchantSku, barcode veya price"
       ],
       "missingRuns": 0,
-      "newProductStatus": "CATEGORY_ATTRIBUTES_UNAVAILABLE",
+      "newProductStatus": "MANDATORY_FIELDS_REQUIRED",
       "productCode": "",
       "stockCode": "",
       "title": "Dolunay Takı Zirkon Taşlı Sallantılı Gold Kadın Küpe"
@@ -740,12 +740,12 @@
     "869900000000068": {
       "barcode": "869900000000068",
       "lastPrice": null,
-      "lastSeen": "2026-12-24T21:14:32.027141",
+      "lastSeen": "2026-12-25T01:27:57.341686",
       "missingFields": [
         "merchantSku, barcode veya price"
       ],
       "missingRuns": 0,
-      "newProductStatus": "CATEGORY_ATTRIBUTES_UNAVAILABLE",
+      "newProductStatus": "MANDATORY_FIELDS_REQUIRED",
       "productCode": "",
       "stockCode": "",
       "title": "Dolunay Takı Clover Luxe Gold Renk Taşlı Kelepçe Bilezik"
@@ -753,12 +753,12 @@
     "869900000000070": {
       "barcode": "869900000000070",
       "lastPrice": null,
-      "lastSeen": "2026-12-24T21:14:32.027558",
+      "lastSeen": "2026-12-25T01:27:57.342068",
       "missingFields": [
         "merchantSku, barcode veya price"
       ],
       "missingRuns": 0,
-      "newProductStatus": "CATEGORY_ATTRIBUTES_UNAVAILABLE",
+      "newProductStatus": "MANDATORY_FIELDS_REQUIRED",
       "productCode": "",
       "stockCode": "",
       "title": "Dolunay Takı Zümrüt Damla Taş Detaylı Zarif Gold Kolye"
@@ -766,12 +766,12 @@
     "869900000000073": {
       "barcode": "869900000000073",
       "lastPrice": null,
-      "lastSeen": "2026-12-24T21:14:32.027529",
+      "lastSeen": "2026-12-25T01:27:57.342042",
       "missingFields": [
         "merchantSku, barcode veya price"
       ],
       "missingRuns": 0,
-      "newProductStatus": "CATEGORY_ATTRIBUTES_UNAVAILABLE",
+      "newProductStatus": "MANDATORY_FIELDS_REQUIRED",
       "productCode": "",
       "stockCode": "",
       "title": "Dolunay Takı Sakura Mine İşlemeli Çiçek Kolye"
@@ -779,12 +779,12 @@
     "869900000000080": {
       "barcode": "869900000000080",
       "lastPrice": null,
-      "lastSeen": "2026-12-24T21:14:32.027501",
+      "lastSeen": "2026-12-25T01:27:57.342017",
       "missingFields": [
         "merchantSku, barcode veya price"
       ],
       "missingRuns": 0,
-      "newProductStatus": "CATEGORY_ATTRIBUTES_UNAVAILABLE",
+      "newProductStatus": "MANDATORY_FIELDS_REQUIRED",
       "productCode": "",
       "stockCode": "",
       "title": "7 Elementli Silver Y taşlı Kolye"
@@ -792,12 +792,12 @@
     "869900000000081": {
       "barcode": "869900000000081",
       "lastPrice": null,
-      "lastSeen": "2026-12-24T21:14:32.027515",
+      "lastSeen": "2026-12-25T01:27:57.342029",
       "missingFields": [
         "merchantSku, barcode veya price"
       ],
       "missingRuns": 0,
-      "newProductStatus": "CATEGORY_ATTRIBUTES_UNAVAILABLE",
+      "newProductStatus": "MANDATORY_FIELDS_REQUIRED",
       "productCode": "",
       "stockCode": "",
       "title": "Dolunay Takı Imperium Premium Paslanmaz Çelik Bileklik"
@@ -805,7 +805,7 @@
     "869900000000083": {
       "barcode": "869900000000083",
       "lastPrice": null,
-      "lastSeen": "2026-12-24T21:14:32.027490",
+      "lastSeen": "2026-12-25T01:27:57.342006",
       "missingRuns": 0,
       "newProductStatus": "CATEGORY_REVIEW_REQUIRED",
       "productCode": "",
@@ -815,12 +815,12 @@
     "869900000000084": {
       "barcode": "869900000000084",
       "lastPrice": null,
-      "lastSeen": "2026-12-24T21:14:32.027477",
+      "lastSeen": "2026-12-25T01:27:57.341993",
       "missingFields": [
         "merchantSku, barcode veya price"
       ],
       "missingRuns": 0,
-      "newProductStatus": "CATEGORY_ATTRIBUTES_UNAVAILABLE",
+      "newProductStatus": "MANDATORY_FIELDS_REQUIRED",
       "productCode": "",
       "stockCode": "",
       "title": "Dolunay Takı Zirkon Taşlı Ay Yıldız Kolye"
@@ -828,12 +828,12 @@
     "869900000000085": {
       "barcode": "869900000000085",
       "lastPrice": null,
-      "lastSeen": "2026-12-24T21:14:32.027464",
+      "lastSeen": "2026-12-25T01:27:57.341982",
       "missingFields": [
         "merchantSku, barcode veya price"
       ],
       "missingRuns": 0,
-      "newProductStatus": "CATEGORY_ATTRIBUTES_UNAVAILABLE",
+      "newProductStatus": "MANDATORY_FIELDS_REQUIRED",
       "productCode": "",
       "stockCode": "",
       "title": "Dolunay Takı Ayarlanabilir Altın Renk Geometrik Zirkon Taşlı Yüzük"
@@ -841,7 +841,7 @@
     "869900000000086": {
       "barcode": "869900000000086",
       "lastPrice": null,
-      "lastSeen": "2026-12-24T21:14:32.027425",
+      "lastSeen": "2026-12-25T01:27:57.341946",
       "missingRuns": 0,
       "newProductStatus": "CATEGORY_REVIEW_REQUIRED",
       "productCode": "",
@@ -851,7 +851,7 @@
     "869900000000087": {
       "barcode": "869900000000087",
       "lastPrice": null,
-      "lastSeen": "2026-12-24T21:14:32.027436",
+      "lastSeen": "2026-12-25T01:27:57.341956",
       "missingRuns": 0,
       "newProductStatus": "CATEGORY_REVIEW_REQUIRED",
       "productCode": "",
@@ -861,7 +861,7 @@
     "869900000000089": {
       "barcode": "869900000000089",
       "lastPrice": null,
-      "lastSeen": "2026-12-24T21:14:32.027448",
+      "lastSeen": "2026-12-25T01:27:57.341967",
       "missingRuns": 0,
       "newProductStatus": "CATEGORY_REVIEW_REQUIRED",
       "productCode": "",
@@ -871,7 +871,7 @@
     "869900000000090": {
       "barcode": "869900000000090",
       "lastPrice": null,
-      "lastSeen": "2026-12-24T21:14:32.027412",
+      "lastSeen": "2026-12-25T01:27:57.341934",
       "missingRuns": 0,
       "newProductStatus": "CATEGORY_REVIEW_REQUIRED",
       "productCode": "",
@@ -881,12 +881,12 @@
     "869900000000091": {
       "barcode": "869900000000091",
       "lastPrice": null,
-      "lastSeen": "2026-12-24T21:14:32.027108",
+      "lastSeen": "2026-12-25T01:27:57.341655",
       "missingFields": [
         "merchantSku, barcode veya price"
       ],
       "missingRuns": 0,
-      "newProductStatus": "CATEGORY_ATTRIBUTES_UNAVAILABLE",
+      "newProductStatus": "MANDATORY_FIELDS_REQUIRED",
       "productCode": "",
       "stockCode": "",
       "title": "Dolunay Takı Zirkon Taşlı Çivi Bileklik"
@@ -894,12 +894,12 @@
     "869900000000092": {
       "barcode": "869900000000092",
       "lastPrice": null,
-      "lastSeen": "2026-12-24T21:14:32.027384",
+      "lastSeen": "2026-12-25T01:27:57.341910",
       "missingFields": [
         "merchantSku, barcode veya price"
       ],
       "missingRuns": 0,
-      "newProductStatus": "CATEGORY_ATTRIBUTES_UNAVAILABLE",
+      "newProductStatus": "MANDATORY_FIELDS_REQUIRED",
       "productCode": "",
       "stockCode": "",
       "title": "Dolunay Takı Damla Kesim Zirkon Taşlı Kolye"
@@ -907,7 +907,7 @@
     "869900000000093": {
       "barcode": "869900000000093",
       "lastPrice": null,
-      "lastSeen": "2026-12-24T21:14:32.027398",
+      "lastSeen": "2026-12-25T01:27:57.341922",
       "missingRuns": 0,
       "newProductStatus": "CATEGORY_REVIEW_REQUIRED",
       "productCode": "",
@@ -917,12 +917,12 @@
     "869900000000095": {
       "barcode": "869900000000095",
       "lastPrice": null,
-      "lastSeen": "2026-12-24T21:14:32.026989",
+      "lastSeen": "2026-12-25T01:27:57.341503",
       "missingFields": [
         "merchantSku, barcode veya price"
       ],
       "missingRuns": 0,
-      "newProductStatus": "CATEGORY_ATTRIBUTES_UNAVAILABLE",
+      "newProductStatus": "MANDATORY_FIELDS_REQUIRED",
       "productCode": "",
       "stockCode": "",
       "title": "Dolunay Takı Yaprak Desenli Ayarlanabilir Yüzük"
@@ -930,12 +930,12 @@
     "869900000000096": {
       "barcode": "869900000000096",
       "lastPrice": null,
-      "lastSeen": "2026-12-24T21:14:32.027372",
+      "lastSeen": "2026-12-25T01:27:57.341898",
       "missingFields": [
         "merchantSku, barcode veya price"
       ],
       "missingRuns": 0,
-      "newProductStatus": "CATEGORY_ATTRIBUTES_UNAVAILABLE",
+      "newProductStatus": "MANDATORY_FIELDS_REQUIRED",
       "productCode": "",
       "stockCode": "",
       "title": "Dolunay Takı 316L Çelik Erkek Kolye"
@@ -943,12 +943,12 @@
     "869900000000099": {
       "barcode": "869900000000099",
       "lastPrice": null,
-      "lastSeen": "2026-12-24T21:14:32.027854",
+      "lastSeen": "2026-12-25T01:27:57.342314",
       "missingFields": [
         "merchantSku, barcode veya price"
       ],
       "missingRuns": 0,
-      "newProductStatus": "CATEGORY_ATTRIBUTES_UNAVAILABLE",
+      "newProductStatus": "MANDATORY_FIELDS_REQUIRED",
       "productCode": "",
       "stockCode": "",
       "title": "Ortası Dönen Çiçekli Bileklik Çelik Gold"
@@ -956,12 +956,12 @@
     "86990000001088": {
       "barcode": "86990000001088",
       "lastPrice": null,
-      "lastSeen": "2026-12-24T21:14:32.026883",
+      "lastSeen": "2026-12-25T01:27:57.341342",
       "missingFields": [
         "merchantSku, barcode veya price"
       ],
       "missingRuns": 0,
-      "newProductStatus": "CATEGORY_ATTRIBUTES_UNAVAILABLE",
+      "newProductStatus": "MANDATORY_FIELDS_REQUIRED",
       "productCode": "",
       "stockCode": "",
       "title": "Zarif yonca tas detaylı çelik küpe"
@@ -971,7 +971,7 @@
       "hbSku": "HBCV0000HXQ2L6",
       "lastHbPrice": 439.99,
       "lastPrice": null,
-      "lastSeen": "2026-12-24T21:14:32.026678",
+      "lastSeen": "2026-12-25T01:27:57.341103",
       "merchantSku": "STK-DLN-00001",
       "missingRuns": 0,
       "productCode": "",
@@ -983,7 +983,7 @@
       "hbSku": "HBCV0000HXQ1FM",
       "lastHbPrice": 327.99,
       "lastPrice": null,
-      "lastSeen": "2026-12-24T21:14:32.028013",
+      "lastSeen": "2026-12-25T01:27:57.342482",
       "merchantSku": "STK-DLN-00002",
       "missingRuns": 0,
       "productCode": "",
@@ -995,7 +995,7 @@
       "hbSku": "HBCV0000HXQ0TT",
       "lastHbPrice": 525.0,
       "lastPrice": null,
-      "lastSeen": "2026-12-24T21:14:32.027971",
+      "lastSeen": "2026-12-25T01:27:57.342433",
       "merchantSku": "STK-DLN-0005",
       "missingRuns": 0,
       "productCode": "",
@@ -1007,7 +1007,7 @@
       "hbSku": "HBCV0000HXPSTB",
       "lastHbPrice": 349.99,
       "lastPrice": null,
-      "lastSeen": "2026-12-24T21:14:32.027921",
+      "lastSeen": "2026-12-25T01:27:57.342373",
       "merchantSku": "STK-DLN-0008",
       "missingRuns": 0,
       "productCode": "",
@@ -1019,7 +1019,7 @@
       "hbSku": "HBCV0000HXQ1NZ",
       "lastHbPrice": 299.99,
       "lastPrice": null,
-      "lastSeen": "2026-12-24T21:14:32.027941",
+      "lastSeen": "2026-12-25T01:27:57.342395",
       "merchantSku": "STK-DLN0008",
       "missingRuns": 0,
       "productCode": "",
@@ -1031,7 +1031,7 @@
       "hbSku": "HBCV0000HXQ1IC",
       "lastHbPrice": 299.99,
       "lastPrice": null,
-      "lastSeen": "2026-12-24T21:14:32.027984",
+      "lastSeen": "2026-12-25T01:27:57.342449",
       "merchantSku": "STK_DLN00003",
       "missingRuns": 0,
       "productCode": "",
