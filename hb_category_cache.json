@@ -97,29 +97,6 @@
       "merge": false
     },
     {
-      "categoryId": 60002402,
-      "name": "Online Eğitim",
-      "displayName": "Online Eğitim",
-      "parentCategoryId": 2147483645,
-      "paths": [
-        "Kitap Film Müzik",
-        "Kitap",
-        "Online Eğitim"
-      ],
-      "leaf": true,
-      "status": "ACTIVE",
-      "type": "HB",
-      "sortId": "729484578",
-      "available": true,
-      "productTypes": [
-        {
-          "name": "Online Eğitim",
-          "productTypeId": 80663017
-        }
-      ],
-      "merge": false
-    },
-    {
       "categoryId": 60002524,
       "name": "Konsept Hediyelikler",
       "displayName": "Konsept Hediyelikler",
@@ -90313,29 +90290,6 @@
       "merge": false
     },
     {
-      "categoryId": 3007065,
-      "name": "Eğitim Yazılımları",
-      "displayName": "Eğitim Yazılımları",
-      "parentCategoryId": 41,
-      "paths": [
-        "Bilgisayar",
-        "Yazılım Ürünleri",
-        "Eğitim Yazılımları"
-      ],
-      "leaf": true,
-      "status": "ACTIVE",
-      "type": "HB",
-      "sortId": "719314997",
-      "available": true,
-      "productTypes": [
-        {
-          "name": "Yazılımlar",
-          "productTypeId": 3446
-        }
-      ],
-      "merge": false
-    },
-    {
       "categoryId": 60008040,
       "name": "Kabinetler",
       "displayName": "Kabinetler",
@@ -90354,98 +90308,6 @@
         {
           "name": "Server",
           "productTypeId": 368
-        }
-      ],
-      "merge": false
-    },
-    {
-      "categoryId": 91410,
-      "name": "Office Yazılımları",
-      "displayName": "Office Yazılımları",
-      "parentCategoryId": 41,
-      "paths": [
-        "Bilgisayar",
-        "Yazılım Ürünleri",
-        "Office Yazılımları"
-      ],
-      "leaf": true,
-      "status": "ACTIVE",
-      "type": "HB",
-      "sortId": "719315001",
-      "available": true,
-      "productTypes": [
-        {
-          "name": "Yazılımlar",
-          "productTypeId": 3446
-        }
-      ],
-      "merge": false
-    },
-    {
-      "categoryId": 139,
-      "name": "İşletim Sistemleri",
-      "displayName": "İşletim Sistemleri",
-      "parentCategoryId": 41,
-      "paths": [
-        "Bilgisayar",
-        "Yazılım Ürünleri",
-        "İşletim Sistemleri"
-      ],
-      "leaf": true,
-      "status": "ACTIVE",
-      "type": "HB",
-      "sortId": "719314998",
-      "available": true,
-      "productTypes": [
-        {
-          "name": "İşletim Sistemleri",
-          "productTypeId": 3076
-        }
-      ],
-      "merge": false
-    },
-    {
-      "categoryId": 60000207,
-      "name": "Antivirüs ve Güvenlik",
-      "displayName": "Antivirüs ve Güvenlik",
-      "parentCategoryId": 41,
-      "paths": [
-        "Bilgisayar",
-        "Yazılım Ürünleri",
-        "Antivirüs ve Güvenlik"
-      ],
-      "leaf": true,
-      "status": "ACTIVE",
-      "type": "HB",
-      "sortId": "719314994",
-      "available": true,
-      "productTypes": [
-        {
-          "name": "Antivirüs",
-          "productTypeId": 3447
-        }
-      ],
-      "merge": false
-    },
-    {
-      "categoryId": 60000208,
-      "name": "Ticari Yazılımlar",
-      "displayName": "Ticari Yazılımlar",
-      "parentCategoryId": 41,
-      "paths": [
-        "Bilgisayar",
-        "Yazılım Ürünleri",
-        "Ticari Yazılımlar"
-      ],
-      "leaf": true,
-      "status": "ACTIVE",
-      "type": "HB",
-      "sortId": "719315004",
-      "available": true,
-      "productTypes": [
-        {
-          "name": "Yazılımlar",
-          "productTypeId": 3446
         }
       ],
       "merge": false
@@ -96337,29 +96199,6 @@
         {
           "name": "Sporcu Besinleri",
           "productTypeId": 2959
-        }
-      ],
-      "merge": false
-    },
-    {
-      "categoryId": 80058013,
-      "name": "Dijital İndirilebilir Lisans",
-      "displayName": "Dijital İndirilebilir Lisans",
-      "parentCategoryId": 41,
-      "paths": [
-        "Bilgisayar",
-        "Yazılım Ürünleri",
-        "Dijital İndirilebilir Lisans"
-      ],
-      "leaf": true,
-      "status": "ACTIVE",
-      "type": "HB",
-      "sortId": "719314993",
-      "available": true,
-      "productTypes": [
-        {
-          "name": "Online Lisans",
-          "productTypeId": 3630
         }
       ],
       "merge": false
@@ -109290,138 +109129,6 @@
       "merge": false
     },
     {
-      "categoryId": 80755000,
-      "name": "Oyun Pinleri",
-      "displayName": "Oyun Pinleri",
-      "parentCategoryId": 80753000,
-      "paths": [
-        "Dijital Ürünler",
-        "Oyun Pinleri"
-      ],
-      "leaf": true,
-      "status": "ACTIVE",
-      "type": "HB",
-      "sortId": "778767103",
-      "available": true,
-      "productTypes": [
-        {
-          "name": "Oyun Pinleri",
-          "productTypeId": 80756001
-        }
-      ],
-      "merge": false
-    },
-    {
-      "categoryId": 80755001,
-      "name": "Dijital Oyunlar",
-      "displayName": "Dijital Oyunlar",
-      "parentCategoryId": 80753000,
-      "paths": [
-        "Dijital Ürünler",
-        "Dijital Oyunlar"
-      ],
-      "leaf": true,
-      "status": "ACTIVE",
-      "type": "HB",
-      "sortId": "778767104",
-      "available": true,
-      "productTypes": [
-        {
-          "name": "Dijital Oyunlar",
-          "productTypeId": 80756002
-        }
-      ],
-      "merge": false
-    },
-    {
-      "categoryId": 80755002,
-      "name": "Film, Dizi, Yayın Paketleri",
-      "displayName": "Film, Dizi, Yayın Paketleri",
-      "parentCategoryId": 80753000,
-      "paths": [
-        "Dijital Ürünler",
-        "Film, Dizi, Yayın Paketleri"
-      ],
-      "leaf": true,
-      "status": "ACTIVE",
-      "type": "HB",
-      "sortId": "778767105",
-      "available": true,
-      "productTypes": [
-        {
-          "name": "Film, Dizi, Yayın Paketleri",
-          "productTypeId": 80756003
-        }
-      ],
-      "merge": false
-    },
-    {
-      "categoryId": 80755008,
-      "name": "Online Lisans",
-      "displayName": "Online Lisans",
-      "parentCategoryId": 80753000,
-      "paths": [
-        "Dijital Ürünler",
-        "Online Lisans"
-      ],
-      "leaf": true,
-      "status": "ACTIVE",
-      "type": "HB",
-      "sortId": "778767107",
-      "available": true,
-      "productTypes": [
-        {
-          "name": "Online Lisanslar",
-          "productTypeId": 80756008
-        }
-      ],
-      "merge": false
-    },
-    {
-      "categoryId": 80755013,
-      "name": "Online Eğitim",
-      "displayName": "Online Eğitim",
-      "parentCategoryId": 80753000,
-      "paths": [
-        "Dijital Ürünler",
-        "Online Eğitim"
-      ],
-      "leaf": true,
-      "status": "ACTIVE",
-      "type": "HB",
-      "sortId": "778767108",
-      "available": true,
-      "productTypes": [
-        {
-          "name": "Online Eğitimler",
-          "productTypeId": 80756009
-        }
-      ],
-      "merge": false
-    },
-    {
-      "categoryId": 80755018,
-      "name": "Hediye Kartları",
-      "displayName": "Hediye Kartları",
-      "parentCategoryId": 80753000,
-      "paths": [
-        "Dijital Ürünler",
-        "Hediye Kartları"
-      ],
-      "leaf": true,
-      "status": "ACTIVE",
-      "type": "HB",
-      "sortId": "778767110",
-      "available": true,
-      "productTypes": [
-        {
-          "name": "Hediye Kartları",
-          "productTypeId": 80756013
-        }
-      ],
-      "merge": false
-    },
-    {
       "categoryId": 80755011,
       "name": "Vizeli",
       "displayName": "Vizeli",
@@ -109536,29 +109243,6 @@
         {
           "name": "Dijital Dergi",
           "productTypeId": 80756012
-        }
-      ],
-      "merge": false
-    },
-    {
-      "categoryId": 80755004,
-      "name": "Etkinlik, Aktivite",
-      "displayName": "Etkinlik, Aktivite",
-      "parentCategoryId": 80755003,
-      "paths": [
-        "Dijital Ürünler",
-        "Eğlence",
-        "Etkinlik, Aktivite"
-      ],
-      "leaf": true,
-      "status": "ACTIVE",
-      "type": "HB",
-      "sortId": "778767104",
-      "available": true,
-      "productTypes": [
-        {
-          "name": "Etkinlik, Aktivite",
-          "productTypeId": 80756004
         }
       ],
       "merge": false
@@ -111017,28 +110701,6 @@
         {
           "name": "Parke",
           "productTypeId": 80801001
-        }
-      ],
-      "merge": false
-    },
-    {
-      "categoryId": 80785004,
-      "name": "Akaryakıt ve Oto Paketleri",
-      "displayName": "Akaryakıt ve Oto Paketleri",
-      "parentCategoryId": 80753000,
-      "paths": [
-        "Dijital Ürünler",
-        "Akaryakıt ve Oto Paketleri"
-      ],
-      "leaf": true,
-      "status": "ACTIVE",
-      "type": "HB",
-      "sortId": "786053085",
-      "available": true,
-      "productTypes": [
-        {
-          "name": "Akaryakıt ve Oto Paketleri",
-          "productTypeId": 80785005
         }
       ],
       "merge": false
@@ -114328,28 +113990,6 @@
         {
           "name": "Bisiklet Yedek Parça",
           "productTypeId": 2599
-        }
-      ],
-      "merge": false
-    },
-    {
-      "categoryId": 80857140,
-      "name": "Yardım",
-      "displayName": "Yardım",
-      "parentCategoryId": 80320442,
-      "paths": [
-        "Özel Ürünler",
-        "Yardım"
-      ],
-      "leaf": true,
-      "status": "ACTIVE",
-      "type": "HB",
-      "sortId": null,
-      "available": true,
-      "productTypes": [
-        {
-          "name": "Yardım",
-          "productTypeId": 80857057
         }
       ],
       "merge": false
